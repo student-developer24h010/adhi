@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>S. Adhithiyan Portfolio</title>
+  <style>
+    /* General Styles */
+    body, html {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* Lava & Smoke Effects */
+    .lava {
+      position: absolute;
+      width: 5px;
+      height: 20px;
+      background: linear-gradient(to bottom, #ff4500, #ff6347, #ffa500);
+      animation: fall 2s infinite;
+      bottom: 100%;
+      left: 50%;
+      border-radius: 50%;
+      opacity: 0.8;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+    }
+
+    .smoke {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      animation: rise 4s infinite;
+    }
+
+    @keyframes rise {
+      0% { transform: translateY(0) scale(0.5); opacity: 0.3; }
+      100% { transform: translateY(-80vh) scale(1.5); opacity: 0; }
+    }
+
+    /* Header / Hero Section */
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      text-align: center;
+      z-index: 1;
+    }
+
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 3px solid #ff4500;
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #ff4500;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: 10px auto;
+      color: #ffa500;
+    }
+
+    /* Sections */
+    section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .skills span {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px 20px;
+      background: #ff4500;
+      border-radius: 20px;
+      color: #fff;
+      font-weight: bold;
+    }
+
+    .contact a {
+      display: block;
+      margin: 10px 0;
+      color: #ffa500;
+      text-decoration: none;
+      font-size: 1.2rem;
+    }
+
+    /* Lava and smoke container */
+    .effects {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Lava & Smoke Effects -->
+  <div class="effects">
+    <!-- Lava drops -->
+    <div class="lava" style="left:10%; animation-delay:0s;"></div>
+    <div class="lava" style="left:30%; animation-delay:1s;"></div>
+    <div class="lava" style="left:50%; animation-delay:0.5s;"></div>
+    <div class="lava" style="left:70%; animation-delay:1.5s;"></div>
+    <div class="lava" style="left:90%; animation-delay:0.2s;"></div>
+    <!-- Smoke -->
+    <div class="smoke" style="left:20%; animation-delay:0s;"></div>
+    <div class="smoke" style="left:50%; animation-delay:1s;"></div>
+    <div class="smoke" style="left:80%; animation-delay:0.5s;"></div>
+  </div>
+
+  <!-- Hero Section -->
+  <header>
+    <img src="profile.jpg" alt="S. Adhithiyan">
+    <h1>S. Adhithiyan</h1>
+    <p>I am a college-level cricket player, and I play e-sports gaming to reduce anxiety. I am also passionate about web development.</p>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Education: BCA, Agurchand Manmull Jain College, 2027</p>
+    <p>Hobbies: Cricket, E-sports gaming, Web Development</p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>Python</span>
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <p>Projects coming soon.</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <a href="mailto:sundarsivan850@gmail.com">Email: sundarsivan850@gmail.com</a>
+      <a href="tel:+919500524298">Phone: +91 9500524298</a>
+    </div>
+  </section>
+
+</body>
+</html>
